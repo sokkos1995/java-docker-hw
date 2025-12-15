@@ -1,0 +1,7 @@
+version: '3'
+
+services:
+  hw:
+    image: 'hw:latest'
+    ports:
+      - 8080
